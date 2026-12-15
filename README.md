@@ -1,9 +1,4 @@
- <p align="center">
-  <br/>
-  <strong>PREM PATEL&nbsp; / &nbsp;BUSINESS INTELLIGENCE PROJECT</strong>
-</p>
-
-<h1 align="center">REVENUE<br/>LEAKAGE INTELLIGENCE</h1>
+<h1 align="center">REVENUE LEAKAGE INTELLIGENCE DASHBOARD</h1>
 
 <p align="center">
   <em>Finding the gaps between revenue generated and revenue protected.</em>
@@ -49,7 +44,7 @@ Revenue performance, profitability, order activity and potential leakage indicat
 
 Explore potential leakage across products, categories, regions, sales channels and time periods.
 
-<img src="Screenshots/leakage-analysis.png" width="100%" alt="Leakage Analysis dashboard"/>
+<img src="https://raw.githubusercontent.com/Premsharan410/Revenue-Leakage-Intelligence-Dashboard/refs/heads/main/Leakage%20Analysis.png" width="100%" alt="Leakage Analysis dashboard"/>
 
 ### 03 &nbsp; / &nbsp; TRANSACTION INVESTIGATION
 
