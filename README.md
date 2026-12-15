@@ -1,16 +1,16 @@
 # 📊 Revenue Leakage Intelligence Dashboard
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/POWER%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/POWER%20BI-Analytics-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
 &#x20; \<img src="[https://img.shields.io/badge/DAX-Data%20Modeling-8064A2?style=for-the-badge](https://img.shields.io/badge/DAX-Data%20Modeling-8064A2?style=for-the-badge)"/>
 &#x20; \<img src="[https://img.shields.io/badge/POWER%20QUERY-ETL-2176AE?style=for-the-badge](https://img.shields.io/badge/POWER%20QUERY-ETL-2176AE?style=for-the-badge)"/>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<b>Turning transactional data into actionable business insights.\</b>
 &#x20; \<br/>
 &#x20; An interactive dashboard to identify, analyze, and investigate potential revenue leakage.
-\</p>
+</p>
 
 ---
 
