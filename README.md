@@ -36,7 +36,7 @@ Three perspectives. One business problem.
 
 Revenue performance, profitability, order activity and potential leakage indicators in one consolidated view.
 
-<img src="Screenshots/overview.png" width="100%" alt="Executive Overview dashboard"/>
+<img src="https://raw.githubusercontent.com/Premsharan410/Revenue-Leakage-Intelligence-Dashboard/refs/heads/main/Screenshots/Overview.png" width="100%" alt="Executive Overview dashboard"/>
 
 ### 02 &nbsp; / &nbsp; LEAKAGE ANALYSIS
 
@@ -44,7 +44,7 @@ Revenue performance, profitability, order activity and potential leakage indicat
 
 Explore potential leakage across products, categories, regions, sales channels and time periods.
 
-<img src="https://raw.githubusercontent.com/Premsharan410/Revenue-Leakage-Intelligence-Dashboard/refs/heads/main/Leakage%20Analysis.png" width="100%" alt="Leakage Analysis dashboard"/>
+<img src="https://raw.githubusercontent.com/Premsharan410/Revenue-Leakage-Intelligence-Dashboard/refs/heads/main/Screenshots/Leakage%20Analysis.png" width="100%" alt="Leakage Analysis dashboard"/>
 
 ### 03 &nbsp; / &nbsp; TRANSACTION INVESTIGATION
 
@@ -52,7 +52,7 @@ Explore potential leakage across products, categories, regions, sales channels a
 
 Filter transactions, inspect suspicious patterns and identify records requiring further review.
 
-<img src="Screenshots/transaction-investigation.png" width="100%" alt="Transaction Investigation dashboard"/>
+<img src="https://raw.githubusercontent.com/Premsharan410/Revenue-Leakage-Intelligence-Dashboard/refs/heads/main/Screenshots/Transaction.png" width="100%" alt="Transaction Investigation dashboard"/>
 
 ---
 
