@@ -134,17 +134,9 @@ Revenue-Leakage-Intelligence/
 └── README.md
 ```
 
-**Explore the report:** Download `Revenue_Leakage.pbix` from the Dashboard folder and open it using Microsoft Power BI Desktop.
+**Explore the report:** Download `Revenue Leakage Intelligence Dashboard.pbix` from the Dashboard folder and open it using Microsoft Power BI Desktop.
 
 > [!IMPORTANT]
 > Potential leakage represents rule-based estimates for investigation. It is not proof of fraud, confirmed financial loss, or recoverable revenue. The 30% discount threshold is a project-defined analytical assumption.
 
 ---
-
-<p align="center">
-  <strong>PREM PATEL</strong>
-  <br/>
-  <sub>Computer Science & Engineering · Data Analytics · Business Intelligence</sub>
-  <br/><br/>
-  <em>Turning data into better questions, and better questions into decisions.</em>
-</p>
