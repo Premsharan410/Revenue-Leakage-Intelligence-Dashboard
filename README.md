@@ -121,15 +121,15 @@ Only transactions meeting the respective conditions contribute to each calculati
 Revenue-Leakage-Intelligence/
 │
 ├── Dashboard/
-│   └── Revenue_Leakage.pbix
+│   └── Revenue Leakage Intelligence Dashboard.pbix
 │
 ├── Dataset/
 │   └── revenue_leakage_transactions.csv
 │
 ├── Screenshots/
-│   ├── overview.png
-│   ├── leakage-analysis.png
-│   └── transaction-investigation.png
+│   ├── Overview.png
+│   ├── Leakage Analysis.png
+│   └── Transaction.png
 │
 └── README.md
 ```
